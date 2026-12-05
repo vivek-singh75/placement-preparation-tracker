@@ -8,7 +8,8 @@ async function fetchMernData(req , res) {
     try {
         const learningContent =await mernQuestionModel.find()
 
-        res.status(200).json({message: "data fetched successfully",
+        res.status(200).json({
+            message: "data fetched successfully",
             learningContent
         })
         

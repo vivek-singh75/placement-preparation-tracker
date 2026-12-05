@@ -9,6 +9,7 @@ const Users = require("./routes/registerUserR");
 const questions = require("./routes/questionsR");
 const dashboardData = require("./routes/dashboardDataRoutes");
 const mernProgress = require("./routes/mernProgressRoutes");
+const dataScienceRouter = require("./routes/dataScience.route")
 
 
 
@@ -44,6 +45,8 @@ app.use("/api/user", Users);
 app.use("/api/question", questions);
 
 app.use("/api/mern" ,  mernProgress);
+
+app.use("/api/dataScience" ,  dataScienceRouter);
 
 app.use("/api" , dashboardData)
 
