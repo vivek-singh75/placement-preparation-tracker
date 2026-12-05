@@ -16,6 +16,8 @@ const sidebar = document.querySelector("#sidebar");
 const menuBtn = document.querySelector("#menuBtn");
 const overlay = document.querySelector("#overlay");
 
+const moreButton = document.querySelector("#moreButton")
+
 const technologyNavigation =
     document.querySelector("#technologyNavigation");
 
@@ -54,6 +56,8 @@ function closeSidebar() {
 }
 
 menuBtn?.addEventListener("click", openSidebar);
+
+moreButton?.addEventListener("click" , openSidebar)
 
 overlay?.addEventListener("click", closeSidebar);
 
@@ -448,8 +452,8 @@ function getTechnologyRoute(technology) {
 
         "MERN": "../html/mern.html",
         "Spring Boot": "/spring-boot",
-        "AI/ML": "/ai-ml",
-        "Data Science": "/data-science",
+        "AI/ML": "..html/AIML.html",
+        "Data Science": "../html/DataScience.html",
         "Cyber Security": "/cyber-security",
         "App Development": "/app-development"
 

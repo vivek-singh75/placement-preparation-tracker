@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>DevTrack | Data Science</title>
+
+    <link
+        rel="stylesheet"
+        href="../css/dataScience.css"
+    >
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- =====================================================
+         SIDEBAR
+    ====================================================== -->
+
+    <aside
+        class="sidebar"
+        id="sidebar"
+    >
+
+        <!-- LOGO -->
+
+        <a
+            href="./Dashboard.html"
+            class="sidebar-logo"
+        >
+
+            <div class="logo-icon">
+                &lt;/&gt;
+            </div>
+
+            <div>
+                <h1>DevTrack</h1>
+                <p>Skill Tracker</p>
+            </div>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="navigation">
+
+            <!-- DASHBOARD -->
+
+            <a
+                href="./Dashboard.html"
+                class="nav-item nav-link"
+            >
+
+                <span class="nav-icon">
+                    ⌂
+                </span>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <!-- DSA - ALWAYS VISIBLE -->
+
+            <a
+                href="./dashboardOfDsa.html"
+                class="nav-item nav-link"
+            >
+
+                <span class="nav-icon">
+                    ◈
+                </span>
+
+                <span>
+                    DSA
+                </span>
+
+            </a>
+
+
+            <!-- SELECTED TECHNOLOGIES -->
+
+            <div class="nav-section-title">
+                PREPARATION
+            </div>
+
+
+            <div
+                id="technologyNavigation"
+                class="technology-navigation"
+            >
+
+                <!--
+                    Selected technologies will be
+                    generated dynamically using JavaScript.
+                -->
+
+            </div>
+
+
+            <div class="nav-divider"></div>
+
+
+            <!-- ANALYTICS -->
+
+            <a
+                href="#"
+                class="nav-item nav-link"
+            >
+
+                <span class="nav-icon">
+                    ◔
+                </span>
+
+                <span>
+                    Analytics
+                </span>
+
+            </a>
+
+
+            <!-- SETTINGS -->
+
+            <a
+                href="#"
+                class="nav-item nav-link"
+            >
+
+                <span class="nav-icon">
+                    ⚙
+                </span>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR PROFILE -->
+
+        <div class="sidebar-bottom">
+
+            <a href="./profile.html" class="sidebar-profile">
+
+                <div
+                    class="avatar"
+                    id="sidebarAvatar"
+                >
+                    V
+                </div>
+
+                <div class="profile-info">
+
+                    <strong id="sidebarName">
+                        Vivek Singh
+                    </strong>
+
+                    <span id="sidebarUsername">
+                        @user
+                    </span>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =====================================================
+         MOBILE OVERLAY
+    ====================================================== -->
+
+    <div
+        id="overlay"
+        class="overlay"
+    ></div>
+
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main
+        class="main"
+        id="mainContent"
+    >
+
+
+        <!-- =================================================
+             TOPBAR
+        ================================================== -->
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <!-- MOBILE MENU BUTTON -->
+
+                <button
+                    id="menuBtn"
+                    class="menu-btn"
+                    type="button"
+                    aria-label="Open navigation"
+                >
+                    ☰
+                </button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="heading-wrapper">
+
+                    <p class="page-label">
+                        MY LEARNING
+                    </p>
+
+                    <h1>
+                        Data Science
+                    </h1>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="topbar-right">
+
+                <!-- NOTIFICATION -->
+
+                <button
+                    class="notification-btn"
+                    type="button"
+                    aria-label="Notifications"
+                >
+                    🔔
+                </button>
+
+
+                <!-- DARK MODE -->
+
+                <button
+                    id="themeBtn"
+                    class="notification-btn"
+                    type="button"
+                    aria-label="Toggle dark mode"
+                >
+                    🌙
+                </button>
+
+
+                <!-- PROFILE -->
+
+                <a href="./profile.html" class="profile">
+
+                    <div
+                        class="avatar"
+                        id="headerAvatar"
+                    >
+                        V
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong id="headerName">
+                            Vivek Singh
+                        </strong>
+
+                        <span id="headerUsername">
+                            @user
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             CONTENT
+        ================================================== -->
+
+        <div class="content">
+
+
+            <!-- =================================================
+                 DATA SCIENCE OVERALL PROGRESS
+            ================================================== -->
+
+            <section class="welcome">
+
+                <div class="welcome-content">
+
+                    <p class="welcome-small">
+                        YOUR LEARNING TRACK
+                    </p>
+
+                    <h2>
+                        Data Science Progress
+                    </h2>
+
+                    <p class="welcome-description">
+
+                        Track your learning progress across
+                        Python, NumPy &amp; Pandas, Statistics,
+                        Machine Learning, Deep Learning, and GenAI.
+
+                    </p>
+
+                </div>
+
+
+                <!-- OVERALL PROGRESS -->
+
+                <div class="overallProgress">
+
+                    <div class="overallTop">
+
+                        <span>
+                            Overall Progress
+                        </span>
+
+                        <strong id="overallPercentage">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-line">
+
+                        <div
+                            id="overallProgressBar"
+                            class="progress-fill"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 DATA SCIENCE MODULES / TECHNOLOGIES
+            ================================================== -->
+
+            <section class="section">
+
+                <div class="section-header">
+
+                    <div>
+
+                        <p class="section-label">
+                            LEARNING PATH
+                        </p>
+
+                        <h2>
+                            Data Science Modules
+                        </h2>
+
+                        <p class="section-description">
+                            Select a module to view its topics below.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="technologyContainer"
+                    class="technologyGrid"
+                >
+
+                    <!-- MODULE CARDS GENERATED BY JS -->
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 TOPICS
+            ================================================== -->
+
+            <section
+                id="topicsSection"
+                class="section"
+            >
+
+                <div class="section-header">
+
+                    <div>
+
+                        <p class="section-label">
+                            TOPIC PROGRESS
+                        </p>
+
+                        <h2 id="selectedTechnology">
+                            Select a Module
+                        </h2>
+
+                        <p class="section-description">
+                            Click on a topic to update its status.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="topicsContainer"
+                    class="topicsGrid"
+                >
+
+                    <div class="emptyTopics">
+
+                        <div class="emptyIcon">
+                            📚
+                        </div>
+
+                        <p>
+                            Select a module above
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+</div>
+
+
+
+<!-- =====================================================
+     MOBILE BOTTOM NAVIGATION
+====================================================== -->
+
+<nav
+    class="mobile-nav"
+    aria-label="Mobile navigation"
+>
+
+
+    <!-- HOME -->
+
+    <a
+        href="./Dashboard.html"
+        class="mobile-nav-item"
+    >
+
+        <span>
+            ⌂
+        </span>
+
+        <small>
+            Home
+        </small>
+
+    </a>
+
+
+
+    <!-- DSA -->
+
+    <a
+        href="./dashboardOfDsa.html"
+        class="mobile-nav-item"
+    >
+
+        <span>
+            ◈
+        </span>
+
+        <small>
+            DSA
+        </small>
+
+    </a>
+
+
+
+    <!-- DYNAMIC SELECTED TECHNOLOGIES -->
+
+    <div
+        id="mobileTechnologyNavigation"
+        class="mobile-technology-navigation"
+    >
+
+        <!--
+            Selected technology links will be
+            generated dynamically using JavaScript.
+        -->
+
+    </div>
+
+
+
+    <!-- MORE -->
+
+    <button
+        id="mobileMoreBtn"
+        class="mobile-nav-item mobile-more-btn"
+        type="button"
+        aria-label="More navigation options"
+    >
+
+        <span>
+            •••
+        </span>
+
+        <small>
+            More
+        </small>
+
+    </button>
+
+
+
+    <!-- MORE MENU -->
+
+    <div
+        id="mobileMoreMenu"
+        class="mobile-more-menu"
+        hidden
+    >
+
+        <!-- Remaining selected technologies will appear here. -->
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     STATUS MODAL
+====================================================== -->
+
+<div
+    id="statusModal"
+    class="statusModal"
+>
+
+
+    <div class="statusBox">
+
+
+        <!-- MODAL HEADER -->
+
+        <div class="modalHeader">
+
+            <div>
+
+                <p class="modalSmallTitle">
+                    UPDATE TOPIC
+                </p>
+
+                <h2 id="modalTopicName">
+                    Topic
+                </h2>
+
+            </div>
+
+
+            <button
+                id="closeModal"
+                class="closeModal"
+                type="button"
+                aria-label="Close modal"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+
+        <!-- STATUS OPTIONS -->
+
+        <div class="statusOptions">
+
+
+            <!-- COMPLETED -->
+
+            <label class="statusOption">
+
+                <input
+                    type="radio"
+                    name="topicStatus"
+                    value="completed"
+                >
+
+                <div>
+
+                    <strong>
+                        Completed
+                    </strong>
+
+                    <span>
+                        I have completed this topic.
+                    </span>
+
+                </div>
+
+            </label>
+
+
+
+            <!-- IN PROGRESS -->
+
+            <label class="statusOption">
+
+                <input
+                    type="radio"
+                    name="topicStatus"
+                    value="progress"
+                >
+
+                <div>
+
+                    <strong>
+                        In Progress
+                    </strong>
+
+                    <span>
+                        I am currently learning this.
+                    </span>
+
+                </div>
+
+            </label>
+
+
+
+            <!-- PENDING -->
+
+            <label class="statusOption">
+
+                <input
+                    type="radio"
+                    name="topicStatus"
+                    value="pending"
+                >
+
+                <div>
+
+                    <strong>
+                        Pending
+                    </strong>
+
+                    <span>
+                        I haven't started this topic.
+                    </span>
+
+                </div>
+
+            </label>
+
+        </div>
+
+
+
+        <!-- MODAL BUTTONS -->
+
+        <div class="modalButtons">
+
+            <button
+                id="cancelStatus"
+                class="cancelBtn"
+                type="button"
+            >
+                Cancel
+            </button>
+
+
+            <button
+                id="saveStatus"
+                class="saveBtn"
+                type="button"
+            >
+                Save Status
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     SCRIPTS
+====================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<script src="../javascript/dataScience.js"></script>
+
+
+</body>
+</html>
