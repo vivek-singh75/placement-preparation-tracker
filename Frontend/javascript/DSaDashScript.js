@@ -15,6 +15,8 @@ let analyticsData = null;
 const sidebar = document.querySelector("#sidebar");
 const menuBtn = document.querySelector("#menuBtn");
 const overlay = document.querySelector("#overlay");
+const themeBtn = document.querySelector("#themeBtn");
+
 
 const totalSolved = document.querySelector("#totalSolved");
 const easyCount = document.querySelector("#easyCount");
@@ -48,6 +50,64 @@ const mobileMoreMenu =
 // =====================================================
 // MOBILE SIDEBAR
 // =====================================================
+
+function applyTheme(theme) {
+
+    const isDark =
+        theme === "dark";
+
+
+    document.body.classList.toggle(
+        "dark",
+        isDark
+    );
+
+
+    if (themeBtn) {
+
+        themeBtn.textContent =
+            isDark ? "☀️" : "🌙";
+
+    }
+
+}
+
+
+function toggleTheme() {
+
+    const isDark =
+        document.body.classList.contains("dark");
+
+
+    const newTheme =
+        isDark ? "light" : "dark";
+
+
+    localStorage.setItem(
+        "theme",
+        newTheme
+    );
+
+
+    applyTheme(newTheme);
+
+}
+
+
+themeBtn?.addEventListener(
+    "click",
+    toggleTheme
+);
+
+
+// Load saved theme
+
+const savedTheme =
+    localStorage.getItem("theme") || "light";
+
+
+applyTheme(savedTheme);
+
 
 function openSidebar() {
 

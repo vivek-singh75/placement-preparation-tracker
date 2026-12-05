@@ -2,7 +2,9 @@
    RESET
 ===================================================== */
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -26,6 +28,10 @@ body {
     color: #171923;
 
     overflow-x: hidden;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
 }
 
 a {
@@ -266,6 +272,10 @@ button {
     margin-top: 3px;
 }
 
+#sidebarName {
+    color: white;
+}
+
 
 /* =====================================================
    AVATAR
@@ -361,6 +371,30 @@ button {
     align-items: center;
 
     gap: 14px;
+}
+
+.notification-btn {
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid var(--border);
+
+    background: white;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.2s ease;
+}
+
+.notification-btn:hover {
+    background: #fafafa;
+    border-color: #d5d6e2;
 }
 
 .profile {
@@ -1120,6 +1154,108 @@ button {
 
 
 /* =====================================================
+   DARK MODE - DASHBOARD
+===================================================== */
+
+body.dark {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+body.dark .topbar h1,
+body.dark .page-heading h2,
+body.dark .section-header h2,
+body.dark .panel-header h3,
+body.dark .stat-value,
+body.dark .topic-name,
+body.dark .weak-name,
+body.dark .skill-name,
+body.dark .legend-name,
+body.dark .focus-name,
+body.dark .activity-title,
+body.dark .quick-action-title,
+body.dark .profile-info strong {
+    color: #f8fafc;
+}
+
+body.dark .notification-btn,
+body.dark .menu-btn {
+    background: #111827;
+    border-color: #263244;
+    color: #f8fafc;
+}
+
+body.dark .notification-btn:hover,
+body.dark .menu-btn:hover {
+    background: #1e293b;
+}
+
+body.dark .stat-card,
+body.dark .panel,
+body.dark .topic-card,
+body.dark .weak-item,
+body.dark .skill-card,
+body.dark .focus-item,
+body.dark .activity-item,
+body.dark .quick-action {
+    background: #111827;
+    border-color: #263244;
+    color: #f8fafc;
+}
+
+body.dark .stat-card:hover,
+body.dark .topic-card:hover,
+body.dark .quick-action:hover {
+    border-color: var(--primary);
+}
+
+body.dark .stat-top,
+body.dark .stat-description,
+body.dark .section-description,
+body.dark .topic-count,
+body.dark .topic-bottom,
+body.dark .weak-count,
+body.dark .difficulty-header,
+body.dark .empty-state,
+body.dark .stat-label,
+body.dark .stat-sub,
+body.dark .skill-count,
+body.dark .focus-progress,
+body.dark .activity-meta,
+body.dark .quick-action-description,
+body.dark .profile-info span {
+    color: #94a3b8;
+}
+
+body.dark .progress-bar,
+body.dark .weak-progress,
+body.dark .difficulty-bar,
+body.dark .skill-progress,
+body.dark .stat-progress {
+    background: #293244;
+}
+
+body.dark .section-badge,
+body.dark .panel-badge,
+body.dark .topic-icon,
+body.dark .stat-icon.purple {
+    background: #211f42;
+    color: #a5a0ff;
+}
+
+body.dark .mobile-nav,
+body.dark .mobile-more-menu {
+    background: #111827;
+    border-top-color: #263244;
+    border-color: #263244;
+}
+
+body.dark .mobile-more-menu .mobile-nav-item:hover {
+    background: #211f42;
+}
+
+
+/* =====================================================
    TABLET
 ===================================================== */
 
@@ -1477,8 +1613,4 @@ button {
         min-width: 38px;
     }
 
-}
-
-#sidebarName{
-color: white;
 }

@@ -276,7 +276,7 @@ function renderTechnologyNavigation(technologies = []) {
         mobileMoreMenu.innerHTML = "";
 
         list.forEach((tech, idx) => {
-            if (idx < 2) {
+            if (idx < 1) {
                 const link = document.createElement("a");
                 link.className = `mobile-nav-item ${tech === "AI/ML" ? "active" : ""}`;
                 link.href = getTechnologyRoute(tech);

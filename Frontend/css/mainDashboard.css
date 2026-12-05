@@ -1244,3 +1244,105 @@ a {
     }
 
 }
+
+
+
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+/* TOPBAR BUTTONS */
+
+.notification-btn {
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid var(--border);
+
+    background: white;
+
+    border-radius: 9px;
+
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.2s ease;
+}
+
+.notification-btn:hover {
+    background: #fafafa;
+    border-color: #d5d6e2;
+}
+
+/* =====================================================
+   DARK MODE - DASHBOARD
+===================================================== */
+
+body.dark {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+body.dark .topbar h1 {
+    color: #f8fafc;
+}
+
+body.dark .notification-btn,
+body.dark .menu-btn {
+    background: #111827;
+    border-color: #263244;
+    color: #f8fafc;
+}
+
+body.dark .notification-btn:hover {
+    background: #1e293b;
+}
+
+/* STAT CARDS, PANELS & SKILL CARDS */
+body.dark .stat-card,
+body.dark .panel,
+body.dark .skill-card,
+body.dark .focus-item,
+body.dark .activity-item,
+body.dark .quick-action {
+    background: #111827;
+    border-color: #263244;
+    color: #f8fafc;
+}
+
+body.dark .stat-value,
+body.dark .panel h2,
+body.dark .skill-name,
+body.dark .legend-name,
+body.dark .focus-name,
+body.dark .activity-title,
+body.dark .quick-action-title {
+    color: #f8fafc;
+}
+
+body.dark .stat-label,
+body.dark .stat-sub,
+body.dark .skill-count,
+body.dark .focus-progress,
+body.dark .activity-meta,
+body.dark .quick-action-description {
+    color: #94a3b8;
+}
+
+body.dark .skill-progress,
+body.dark .stat-progress {
+    background: #293244;
+}
+
+body.dark .mobile-nav {
+    background: #111827;
+    border-top-color: #263244;
+}

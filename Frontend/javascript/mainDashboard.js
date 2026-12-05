@@ -37,6 +37,9 @@ const quickActions =
     document.querySelector("#quickActions");
 
 
+const themeBtn = document.querySelector("#themeBtn");
+
+
 // =====================================================
 // MOBILE SIDEBAR
 // =====================================================
@@ -62,9 +65,67 @@ moreButton?.addEventListener("click" , openSidebar)
 overlay?.addEventListener("click", closeSidebar);
 
 
+function applyTheme(theme) {
+
+    const isDark =
+        theme === "dark";
+
+
+    document.body.classList.toggle(
+        "dark",
+        isDark
+    );
+
+
+    if (themeBtn) {
+
+        themeBtn.textContent =
+            isDark ? "☀️" : "🌙";
+
+    }
+
+}
+
+
+function toggleTheme() {
+
+    const isDark =
+        document.body.classList.contains("dark");
+
+
+    const newTheme =
+        isDark ? "light" : "dark";
+
+
+    localStorage.setItem(
+        "theme",
+        newTheme
+    );
+
+
+    applyTheme(newTheme);
+
+}
+
+
+themeBtn?.addEventListener(
+    "click",
+    toggleTheme
+);
+
+
+// Load saved theme
+
+const savedTheme =
+    localStorage.getItem("theme") || "light";
+
+
+applyTheme(savedTheme);
+
 // =====================================================
 // GET DASHBOARD DATA
 // =====================================================
+
 
 async function fetchDashboard() {
 
@@ -452,7 +513,7 @@ function getTechnologyRoute(technology) {
 
         "MERN": "../html/mern.html",
         "Spring Boot": "/spring-boot",
-        "AI/ML": "..html/AIML.html",
+        "AI/ML": "../html/AIML.html",
         "Data Science": "../html/DataScience.html",
         "Cyber Security": "/cyber-security",
         "App Development": "/app-development"

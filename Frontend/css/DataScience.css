@@ -115,7 +115,6 @@ a {
     transition: transform 0.25s ease;
 }
 
-
 /* LOGO */
 
 .sidebar-logo {
@@ -678,6 +677,7 @@ a {
         box-shadow 0.2s ease;
 }
 
+topbar-right
 .techCard:hover {
     transform: translateY(-3px);
 
@@ -1616,7 +1616,7 @@ body.dark .mobile-more-menu {
 
         gap: 3px;
 
-        z-index: 1100;
+        z-index: 900;
     }
 
     .mobile-nav-item {

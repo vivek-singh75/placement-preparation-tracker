@@ -307,11 +307,11 @@ function renderProfile(user) {
 
 function getSkillIcon(name) {
     const icons = {
-        "DSA": "DS",
+        "Data Science": "DS",        
         "MERN": "M",
         "Spring Boot": "SB",
         "AI/ML": "AI",
-        "Data Science": "DS",
+
         "Cyber Security": "CS",
         "App Development": "AD"
     };
@@ -320,10 +320,11 @@ function getSkillIcon(name) {
 
 function getTechnologyRoute(technology) {
     const routes = {
+        "Data Science": "./DataScience.html",        
         "MERN": "./mern.html",
         "Spring Boot": "./springBoot.html",
         "AI/ML": "./aiMl.html",
-        "Data Science": "./DataScience.html",
+
         "Cyber Security": "./cyberSecurity.html",
         "App Development": "./appDevelopment.html"
     };
@@ -333,7 +334,7 @@ function getTechnologyRoute(technology) {
 function renderTechnologyNavigation(technologies = []) {
     const list = technologies.length > 0
         ? technologies
-        : ["MERN", "Data Science", "AI/ML", "Spring Boot", "Cyber Security", "App Development"];
+        : [ "Data Science", "AI/ML", "MERN", "Spring Boot", "Cyber Security", "App Development"];
 
     if (technologyNavigation) {
         technologyNavigation.innerHTML = "";
@@ -354,7 +355,7 @@ function renderTechnologyNavigation(technologies = []) {
         mobileMoreMenu.innerHTML = "";
 
         list.forEach((tech, idx) => {
-            if (idx < 2) {
+            if (idx < 1) {
                 const link = document.createElement("a");
                 link.className = `mobile-nav-item ${tech === "Data Science" ? "active" : ""}`;
                 link.href = getTechnologyRoute(tech);

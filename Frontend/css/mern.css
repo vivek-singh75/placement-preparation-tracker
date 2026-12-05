@@ -1611,7 +1611,7 @@ body.dark .mobile-more-menu {
 
         gap: 3px;
 
-        z-index: 1100;
+        z-index: 1000;
     }
 
     .mobile-nav-item {
